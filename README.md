@@ -1,0 +1,2 @@
+# SausageManServer
+SausageManServer for SSM
